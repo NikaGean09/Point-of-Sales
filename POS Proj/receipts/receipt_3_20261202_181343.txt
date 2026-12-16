@@ -1,0 +1,14 @@
+           SIMPLE POS           
+================================
+Sale #3
+2026-12-02 18:13:43 Taipei Standard Time
+--------------------------------
+Coffee x2                  ₱7.00
+Sandwich x1                ₱6.00
+Tea x1                     ₱2.75
+--------------------------------
+TOTAL                     ₱15.75
+RECEIVED                  ₱50.00
+CHANGE                    ₱34.25
+
+           Thank you!           
